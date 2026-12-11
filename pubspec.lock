@@ -49,6 +49,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.9"
+<<<<<<< HEAD
   cupertino_ui:
     dependency: transitive
     description:
@@ -57,6 +58,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.8"
+=======
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   fake_async:
     dependency: transitive
     description:
@@ -78,16 +81,20 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.0.0"
+<<<<<<< HEAD
   flutter_localizations:
     dependency: transitive
     description: flutter
     source: sdk
     version: "0.0.0"
+=======
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   flutter_test:
     dependency: "direct dev"
     description: flutter
     source: sdk
     version: "0.0.0"
+<<<<<<< HEAD
   intl:
     dependency: transitive
     description:
@@ -96,6 +103,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.20.3"
+=======
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   leak_tracker:
     dependency: transitive
     description:
@@ -128,6 +137,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
+<<<<<<< HEAD
   listen:
     dependency: transitive
     description:
@@ -136,6 +146,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.1"
+=======
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   matcher:
     dependency: transitive
     description:
@@ -152,6 +164,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.13.0"
+<<<<<<< HEAD
   material_ui:
     dependency: "direct main"
     description:
@@ -160,14 +173,23 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.13.0"
+=======
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   meta:
     dependency: transitive
     description:
       name: meta
+<<<<<<< HEAD
       sha256: "307249ce4ff29d58a18e97f6345f539382eb9c9c29ecda628900f31de0443dd9"
       url: "https://pub.dev"
     source: hosted
     version: "1.19.0"
+=======
+      sha256: c82594181e3312f3d0695fc95aaaf7758d75b8d4ae2bbecf223b9fd5109a059d
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.18.3"
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   path:
     dependency: transitive
     description:
@@ -225,18 +247,32 @@ packages:
     dependency: transitive
     description:
       name: test_api
+<<<<<<< HEAD
       sha256: "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
       url: "https://pub.dev"
     source: hosted
     version: "0.7.14"
+=======
+      sha256: "2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.7.12"
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   vector_math:
     dependency: transitive
     description:
       name: vector_math
+<<<<<<< HEAD
       sha256: "92b9910f66ed1057fd4da7b040ae7c74cafacf885bdc81be496928d5049b032d"
       url: "https://pub.dev"
     source: hosted
     version: "2.4.3"
+=======
+      sha256: "1d774bbdf6b72a0b12122fc1560c9c2d2a67db5a4a4cc2bd8a5c990ab20e3188"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.0"
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   vm_service:
     dependency: transitive
     description:
@@ -246,5 +282,10 @@ packages:
     source: hosted
     version: "15.4.0"
 sdks:
+<<<<<<< HEAD
   dart: ">=3.14.2 <4.0.0"
   flutter: ">=3.47.0"
+=======
+  dart: ">=3.13.7 <4.0.0"
+  flutter: ">=3.18.0-18.0.pre.54"
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5

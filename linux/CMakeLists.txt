@@ -106,7 +106,11 @@ foreach(bundled_library ${PLUGIN_BUNDLED_LIBRARIES})
     COMPONENT Runtime)
 endforeach(bundled_library)
 
+<<<<<<< HEAD
 # Copy the native assets provided by the hook/build.dart from all packages.
+=======
+# Copy the native assets provided by the build.dart from all packages.
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
 set(NATIVE_ASSETS_DIR "${PROJECT_BUILD_DIR}native_assets/linux/")
 install(DIRECTORY "${NATIVE_ASSETS_DIR}"
    DESTINATION "${INSTALL_BUNDLE_LIB_DIR}"

@@ -39,7 +39,11 @@ add_definitions(-DUNICODE -D_UNICODE)
 # of modifying this function.
 function(APPLY_STANDARD_SETTINGS TARGET)
   target_compile_features(${TARGET} PUBLIC cxx_std_17)
+<<<<<<< HEAD
   target_compile_options(${TARGET} PRIVATE /W4 /WX /wd4100)
+=======
+  target_compile_options(${TARGET} PRIVATE /W4 /WX /wd"4100")
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
   target_compile_options(${TARGET} PRIVATE /EHsc)
   target_compile_definitions(${TARGET} PRIVATE "_HAS_EXCEPTIONS=0")
   target_compile_definitions(${TARGET} PRIVATE "$<$<CONFIG:Debug>:_DEBUG>")
@@ -87,7 +91,11 @@ if(PLUGIN_BUNDLED_LIBRARIES)
     COMPONENT Runtime)
 endif()
 
+<<<<<<< HEAD
 # Copy the native assets provided by the hook/build.dart from all packages.
+=======
+# Copy the native assets provided by the build.dart from all packages.
+>>>>>>> 2e006e5d77b9e3950b39cf0860809ed9c5b514d5
 set(NATIVE_ASSETS_DIR "${PROJECT_BUILD_DIR}native_assets/windows/")
 install(DIRECTORY "${NATIVE_ASSETS_DIR}"
    DESTINATION "${INSTALL_BUNDLE_LIB_DIR}"
