@@ -1,13 +1,18 @@
 import 'package:flutter/material.dart';
 
+import '../models/skill_post.dart';
 import '../theme/app_theme.dart';
+import 'category_tag.dart';
+import 'initial_avatar.dart';
 
+/// Shared card that shows one skill post.
+/// Used on Home, Skill List and Search & Filter.
 class SkillCard extends StatelessWidget {
   final String name;
   final String offered;
   final String wanted;
   final String category;
-  final IconData icon;
+  final IconData? icon;
   final VoidCallback? onTap;
 
   const SkillCard({
@@ -16,50 +21,72 @@ class SkillCard extends StatelessWidget {
     required this.offered,
     required this.wanted,
     required this.category,
-    required this.icon,
+    this.icon,
     this.onTap,
   });
+
+  /// Builds the card straight from a [SkillPost].
+  factory SkillCard.fromPost(SkillPost post, {VoidCallback? onTap}) {
+    return SkillCard(
+      name: post.name,
+      offered: post.offeredSkill,
+      wanted: post.wantedSkill,
+      category: post.category,
+      onTap: onTap,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
+      elevation: 0,
+      color: AppTheme.backgroundColor,
+      surfaceTintColor: Colors.transparent,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        side: const BorderSide(color: AppTheme.borderColor),
+      ),
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(12),
         child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+          padding: const EdgeInsets.all(AppTheme.spaceMd),
+          child: Row(
             children: [
-              Row(
-                children: [
-                  CircleAvatar(
-                    backgroundColor: const Color(0xFFE5EEEE),
-                    child: Icon(icon, color: AppTheme.primaryColor),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Text(
+              InitialAvatar(name: name, icon: icon),
+              const SizedBox(width: AppTheme.spaceMd),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
                       name,
-                      style: const TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.bold,
-                      ),
+                      style: AppTheme.subheadingStyle,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                     ),
-                  ),
-                  const Icon(Icons.arrow_forward_ios, size: 16),
-                ],
+                    const SizedBox(height: 4),
+                    Text(
+                      'Can teach: $offered',
+                      style: AppTheme.bodyStyle,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    Text(
+                      'Wants to learn: $wanted',
+                      style: AppTheme.bodyStyle,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    const SizedBox(height: AppTheme.spaceSm),
+                    CategoryTag(label: category),
+                  ],
+                ),
               ),
-              const SizedBox(height: 14),
-              Text('Can teach: $offered'),
-              const SizedBox(height: 5),
-              Text('Wants to learn: $wanted'),
-              const SizedBox(height: 10),
-              Chip(
-                label: Text(category),
-                backgroundColor: const Color(0xFFE5EEEE),
-                side: BorderSide.none,
+              const Icon(
+                Icons.chevron_right_rounded,
+                color: AppTheme.textColor,
               ),
             ],
           ),
